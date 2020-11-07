@@ -9,3 +9,4 @@ Team will follow following development workflow
 * Feature will be tested thoroughly by the QA staff and report the result. 
 * If QA passes the test, the feature code is ready to be merged to master branch. 
 * The owner of the feature will merge the code to the master branch of the repo. 
+* Master branch should only have **stable code** because code will be moved to production server from master branch only
