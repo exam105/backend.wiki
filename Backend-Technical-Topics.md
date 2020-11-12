@@ -1,0 +1,17 @@
+Clean Architecture Implementation
+* https://irahardianto.github.io/service-pattern-go/
+* https://github.com/enternal-hoge/echo-production-example (Adopt good points from here)
+
+Connection Pooling
+* https://www.alexedwards.net/blog/configuring-sqldb
+* http://go-database-sql.org/connection-pool.html
+
+Golang dependency
+* https://medium.com/@monirz/golang-dependency-solution-with-go-module-and-docker-8967da6dd9f6
+* https://medium.com/@adiach3nko/package-management-with-go-modules-the-pragmatic-guide-c831b4eaaf31
+
+Postgres container
+* Postgres Docker Container => https://hackernoon.com/how-to-install-postgresql-with-docker-quickly-ki7g363m
+* "docker run --name postgres_container -e POSTGRES_USER=muhammad -e POSTGRES_PASSWORD=abc123 -p 5432:5432 -v /data:/var/lib/postgresql/data -d postgres"
+
+
