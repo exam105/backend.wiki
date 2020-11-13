@@ -32,3 +32,6 @@ Viper for configuration management in Golang
 
 Add a disk to an Ubuntu VirtualBox VM
 * https://www.zachpfeffer.com/single-post/Add-a-disk-to-an-Ubuntu-VirtualBox-VM
+
+How init() works in Golang
+* https://stackoverflow.com/questions/24790175/when-is-the-init-function-run
