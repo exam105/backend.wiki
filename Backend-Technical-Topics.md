@@ -20,5 +20,15 @@ Use of Environment Variable for Sensitive Information
 Encrypt And Decrypt Data In A Golang Application With The Crypto Packages
 * https://www.thepolyglotdeveloper.com/2018/02/encrypt-decrypt-data-golang-application-crypto-packages/
 
+Hashed Passwords with PostgreSQL's pgcrypto
+* https://www.meetspaceapp.com/2016/04/12/passwords-postgresql-pgcrypto.html
+
+POSTGRES with GOLANG
+* https://www.calhoun.io/using-postgresql-with-go/
+
 Viper for configuration management in Golang
 * https://github.com/spf13/viper
+* https://medium.com/@jomzsg/the-easy-way-to-handle-configuration-file-in-golang-using-viper-6b3c88d2ee79
+
+Add a disk to an Ubuntu VirtualBox VM
+* https://www.zachpfeffer.com/single-post/Add-a-disk-to-an-Ubuntu-VirtualBox-VM
