@@ -35,3 +35,6 @@ Add a disk to an Ubuntu VirtualBox VM
 
 How init() works in Golang
 * https://stackoverflow.com/questions/24790175/when-is-the-init-function-run
+
+Logging in Go: Choosing a System and Using it
+* https://www.honeybadger.io/blog/golang-logging/
