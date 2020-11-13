@@ -19,3 +19,6 @@ Use of Environment Variable for Sensitive Information
 
 Encrypt And Decrypt Data In A Golang Application With The Crypto Packages
 * https://www.thepolyglotdeveloper.com/2018/02/encrypt-decrypt-data-golang-application-crypto-packages/
+
+Viper for configuration management in Golang
+* https://github.com/spf13/viper
