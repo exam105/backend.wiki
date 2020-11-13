@@ -14,4 +14,6 @@ Postgres container
 * Postgres Docker Container => https://hackernoon.com/how-to-install-postgresql-with-docker-quickly-ki7g363m
 * "docker run --name postgres_container -e POSTGRES_USER=muhammad -e POSTGRES_PASSWORD=abc123 -p 5432:5432 -v /data:/var/lib/postgresql/data -d postgres"
 
+Use of Environment Variable for Sensitive Information
+* https://mkyong.com/linux/how-to-set-environment-variable-in-ubuntu/
 
