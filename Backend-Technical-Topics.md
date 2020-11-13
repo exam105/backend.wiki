@@ -17,3 +17,5 @@ Postgres container
 Use of Environment Variable for Sensitive Information
 * https://mkyong.com/linux/how-to-set-environment-variable-in-ubuntu/
 
+Encrypt And Decrypt Data In A Golang Application With The Crypto Packages
+* https://www.thepolyglotdeveloper.com/2018/02/encrypt-decrypt-data-golang-application-crypto-packages/
