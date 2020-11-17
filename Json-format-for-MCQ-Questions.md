@@ -6,7 +6,7 @@
     "season": "Jan",
     "system": "IGCSE / AS / O-Level",
     "board": "Edexcel / OCR / AQA / CIE",
-    "Series": "No Series / 1 / 2 / 3",
+    "series": "No Series / 1 / 2 / 3",
     "Paper": "1 Foundation/Higher/Pure/Maths etc...",
     "questions": [
       {
