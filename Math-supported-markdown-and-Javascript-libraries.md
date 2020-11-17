@@ -4,3 +4,4 @@
 * https://upmath.me/
 * https://github.com/mundimark/awesome-markdown-editors (List of markdown editors)
 * https://cnpmjs.org/browse/keyword/mathjax (List of mathjax components and libraries)
+* https://www.codecogs.com/latex/eqneditor.php (Math Markdown code generator)
