@@ -1,87 +1,84 @@
 ```json
 [
   {
-    "year": "2002",
-    "subject": "economics",
-    "season": "Jan",
-    "system": "IGCSE / AS / O-Level",
-    "board": "Edexcel / OCR / AQA / CIE",
-    "series": "No Series / 1 / 2 / 3",
-    "Paper": "1 Foundation/Higher/Pure/Maths etc...",
-    "questions": [
+    "subject": "Maths",
+    "system": "IGSCE",
+    "board": "Edexcel",
+    "series": "2",
+    "paper": "Foundation"
+  },
+  {
+    "questions": "first Question",
+    "options": [
       {
-        "questions": "first question",
-        "options": [
-          {
-            "option": "first option",
-            "id": 96.30425710994281,
-            "correct": false
-          },
-          {
-            "option": "second option",
-            "id": 43.57663317768594,
-            "correct": false
-          },
-          {
-            "option": "third option",
-            "id": 65.93320601644173,
-            "correct": false
-          },
-          {
-            "option": "fourth option",
-            "id": 28.98035708193387,
-            "correct": false
-          }
-        ],
-        "Topic": [
-          {
-            "topic": "topic1",
-            "id": 55.73273209522311
-          },
-          {
-            "topic": "topic2",
-            "id": 4.867622671730643
-          }
-        ],
-        "marks": "2"
+        "option": "1",
+        "id": 80.67393162283724,
+        "correct": false
       },
       {
-        "questions": "second question",
-        "options": [
-          {
-            "option": "1",
-            "id": 57.9516552589308,
-            "correct": false
-          },
-          {
-            "option": "2",
-            "id": 47.13675103621466,
-            "correct": false
-          },
-          {
-            "option": "3",
-            "id": 49.16430195673887,
-            "correct": false
-          },
-          {
-            "option": "4",
-            "id": 96.94643008280575,
-            "correct": false
-          }
-        ],
-        "Topic": [
-          {
-            "topic": "topic 3",
-            "id": 15.660162917236597
-          },
-          {
-            "topic": "topic 4",
-            "id": 7.705888315749965
-          }
-        ],
-        "marks": "2"
+        "option": "2",
+        "id": 8.144576421133042,
+        "correct": false
+      },
+      {
+        "option": "3",
+        "id": 17.050694766280206,
+        "correct": true
+      },
+      {
+        "option": "4",
+        "id": 95.25096177390174,
+        "correct": false
       }
-    ]
+    ],
+    "Topic": [
+      {
+        "topic": "first topic",
+        "id": 93.7093045367448
+      },
+      {
+        "topic": "second topic",
+        "id": 33.77900469560675
+      }
+    ],
+    "marks": "2"
+  },
+  {
+    "questions": "Second Question",
+    "options": [
+      {
+        "option": "5",
+        "id": 91.49343028825325,
+        "correct": false
+      },
+      {
+        "option": "6",
+        "id": 45.8360920313098,
+        "correct": false
+      },
+      {
+        "option": "7",
+        "id": 92.77155930477437,
+        "correct": false
+      },
+      {
+        "option": "8",
+        "id": 6.227011599051324,
+        "correct": false
+      }
+    ],
+    "Topic": [
+      {
+        "topic": "third",
+        "id": 86.2337737483251
+      },
+      {
+        "topic": "fourth",
+        "id": 23.996197355979465
+      }
+    ],
+    "marks": "5"
   }
 ]
 ```
+Note: Year and season (Jan, Jun, Nov) is missing.
