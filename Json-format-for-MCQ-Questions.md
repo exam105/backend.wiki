@@ -31,7 +31,7 @@
         "correct": false
       }
     ],
-    "Topic": [
+    "topic": [
       {
         "topic": "first topic",
         "id": 93.7093045367448
@@ -67,7 +67,7 @@
         "correct": false
       }
     ],
-    "Topic": [
+    "topic": [
       {
         "topic": "third",
         "id": 86.2337737483251
@@ -80,5 +80,6 @@
     "marks": "5"
   }
 ]
+
 ```
 Note: Year and season (Jan, Jun, Nov) is missing.
