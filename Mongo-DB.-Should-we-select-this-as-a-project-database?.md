@@ -1,8 +1,8 @@
 # Analysis result:
-After going through the docs and reading many articles, I think No-Sql database can be a good fit for the project. 
+After going through the docs and reading many articles, I think NoSQL database can be a good fit for the project. 
 The most powerful plus point is the ability to Scale Easily. This is a requirement of the project also and it looks simple to scale with MongoDB. 
 
-A handful of help is also available on the internet for MongoDB with Golang which is also very helpful.
+A handful of help is also available on the internet for MongoDB with Golang which is another positive sign.
 
 Advantages of MongoDB: 
 https://www.mongodb.com/nosql-explained/advantages
