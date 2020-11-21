@@ -3,7 +3,7 @@ After going through the docs and reading many articles, I think NoSQL database c
 The most powerful plus point is the ability to Scale Easily. This is a requirement of the project also and it looks simple to scale with MongoDB. 
 
 **Why NoSQL database can be a good choice for the project**
-- We don't need transactional feature. 
+- We don't need database transaction. 
 - We can afford redundancy in the database. 
 - Need Replication and Sharding feature. 
 - We want to avoid transformation between Json to tabular format and again back to json. 
