@@ -4,6 +4,13 @@ The most powerful plus point is the ability to Scale Easily. This is a requireme
 
 A handful of help is also available on the internet for MongoDB with Golang which is another positive sign.
 
+Why NoSQL database can be a good choice for the project
+- We don't need transactional feature. 
+- We can afford redundancy in the database. 
+- Need Replication and Sharding feature. 
+- We want to avoid transformation between Json to tabular format back and forth. 
+- The project is Read Heavy
+
 Advantages of MongoDB: 
 https://www.mongodb.com/nosql-explained/advantages
 
