@@ -6,7 +6,7 @@ The most powerful plus point is the ability to Scale Easily. This is a requireme
 - We don't need transactional feature. 
 - We can afford redundancy in the database. 
 - Need Replication and Sharding feature. 
-- We want to avoid transformation between Json to tabular format back and forth. 
+- We want to avoid transformation between Json to tabular format and again back to json. 
 - The project is Read Heavy. Reads are fast in NoSQL.
 - Helpful resources are easily available on the internet for MongoDB with Golang which can make life easier.
 
