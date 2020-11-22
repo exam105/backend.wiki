@@ -5,3 +5,4 @@
 * https://github.com/mundimark/awesome-markdown-editors (List of markdown editors)
 * https://cnpmjs.org/browse/keyword/mathjax (List of mathjax components and libraries)
 * https://www.codecogs.com/latex/eqneditor.php (Math Markdown code generator)
+* https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference?page=1&tab=votes (Link full of math symbols and helpful content)
