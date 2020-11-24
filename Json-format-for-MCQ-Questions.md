@@ -11,6 +11,7 @@
   },
   {
     "questions": "first question",
+    "marks": "3",
     "options": [
       {
         "option": "1",
@@ -42,11 +43,11 @@
         "topic": "second topic",
         "id": 34.21413446556678
       }
-    ],
-    "marks": "3"
+    ]
   },
   {
     "questions": "second Question",
+    "marks": "4",
     "options": [
       {
         "option": "5",
@@ -78,8 +79,7 @@
         "topic": "fourth topic",
         "id": 99.91632247847242
       }
-    ],
-    "marks": "4"
+    ]
   }
 ]
 ```
