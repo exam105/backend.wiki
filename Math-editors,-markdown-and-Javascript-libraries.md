@@ -10,3 +10,4 @@
 * https://www.mathcha.io/ (Very good online Editor for Math and generating LaTeX)
 * http://visualmatheditor.equatheque.net/index.html (Math editor)
 * https://typora.io/ (Downloadable editor for Windows and Linux)
+* https://www.npmjs.com/search?q=mathjax&page=1 (List of React components and Markdown options)
