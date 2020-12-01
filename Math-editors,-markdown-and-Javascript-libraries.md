@@ -13,3 +13,6 @@
 * https://www.npmjs.com/search?q=mathjax&page=1 (List of React components and Markdown options)
 * https://tutorial.math.lamar.edu/mathjax.aspx (MathJax configuration and help)
 * https://www.tuhh.de/MathJax/test/examples.html
+
+# Markdown to Json Converter
+- https://hjson.github.io/try.html
