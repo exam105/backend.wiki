@@ -127,42 +127,6 @@
         "id": 34.21413446556678
       }
     ]
-  },
-  {
-    "questions": "second Question",
-    "marks": "4",
-    "options": [
-      {
-        "option": "Qs2 Option 1 for student",
-        "id": 31.953137817280684,
-        "correct": false
-      },
-      {
-        "option": "Qs2 Option 2 for student",
-        "id": 2.5622506043014637,
-        "correct": false
-      },
-      {
-        "option": "Qs2 Option 3 for student",
-        "id": 59.79816682347845,
-        "correct": false
-      },
-      {
-        "option": "Qs2 Option 4 for student",
-        "id": 65.03380806655082,
-        "correct": false
-      }
-    ],
-    "topic": [
-      {
-        "topic": "third topic",
-        "id": 77.87768804485715
-      },
-      {
-        "topic": "fourth topic",
-        "id": 99.91632247847242
-      }
-    ]
   }
 ]
 ```
