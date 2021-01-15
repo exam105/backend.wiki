@@ -15,33 +15,27 @@
     "options": [
       {
         "option": "1",
-        "id": 97.42951947307023,
         "correct": false
       },
       {
         "option": "2",
-        "id": 7.781569846645708,
         "correct": false
       },
       {
         "option": "3",
-        "id": 87.47501622111076,
         "correct": true
       },
       {
         "option": "4",
-        "id": 72.67739130359591,
         "correct": false
       }
     ],
     "topic": [
       {
-        "topic": "first topic",
-        "id": 45.08173570694427
+        "topic": "first topic"
       },
       {
-        "topic": "second topic",
-        "id": 34.21413446556678
+        "topic": "second topic"
       }
     ]
   },
@@ -51,33 +45,27 @@
     "options": [
       {
         "option": "5",
-        "id": 31.953137817280684,
         "correct": false
       },
       {
         "option": "6",
-        "id": 2.5622506043014637,
         "correct": false
       },
       {
         "option": "7",
-        "id": 59.79816682347845,
         "correct": false
       },
       {
         "option": "8",
-        "id": 65.03380806655082,
         "correct": false
       }
     ],
     "topic": [
       {
-        "topic": "third topic",
-        "id": 77.87768804485715
+        "topic": "third topic"
       },
       {
-        "topic": "fourth topic",
-        "id": 99.91632247847242
+        "topic": "fourth topic"
       }
     ]
   }
@@ -119,12 +107,10 @@
     ],
     "topic": [
       {
-        "topic": "Economics first topic",
-        "id": 45.08173570694427
+        "topic": "Economics first topic"
       },
       {
-        "topic": "Economics second topic",
-        "id": 34.21413446556678
+        "topic": "Economics second topic"
       }
     ]
   }
