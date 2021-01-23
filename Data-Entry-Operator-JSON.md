@@ -1,5 +1,5 @@
 ### Get data entry operators
-Url : http://localhost:9090/superuser/operators , Method: POST
+Url : http://localhost:9090/superuser/operator , Method: POST
 ```Json
 [
     {
@@ -16,7 +16,7 @@ Url : http://localhost:9090/superuser/operators , Method: POST
 ***
 
 ### Add data entry operators
-Url : http://localhost:9090/superuser/operator , Method: GET
+Url : http://localhost:9090/superuser/operators , Method: GET
 ```json
     {
         "username": "Good operator",
