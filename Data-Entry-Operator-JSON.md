@@ -3,12 +3,14 @@ Url : http://localhost:9090/superuser/operator , Method: POST
 ```Json
 [
     {
-        "username": "op1",
-        "email": "op1@email.com"
+        "id": "600c4b47ddf4dbe478959a49",
+        "username": "Jipsy operator",
+        "email": "jipsy@email.com"
     },
     {
-        "username": "Good operator",
-        "email": "good@email.com"
+        "id": "600c4efc141dd43f057bb7e7",
+        "username": "Hach operator",
+        "email": "Hach@email.com"
     }
 ]
 ```
