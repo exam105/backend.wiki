@@ -5,10 +5,14 @@
 * POST 	/superuser/operator/:id
 * DELETE  /superuser/operator/:id
 
-### Question Backend Path
+### Metadata Backend Path
 * GET  /dashboard/de/test
-* POST /dashboard/de/questions        (Save questions to DB)
 * GET  /dashboard/de/metadata         (Get metadata by user)
 * POST /dashboard/de/metadata/:id     (Update metadata by user)
-* DELETE /dashboard/de/metadata/:id   (Delete metadata by user)
+* DELETE /dashboard/de/metadata/:id   (Delete metadata by user - This function will only delete metadata but the question will remain in the DB)
+
+### Question Backend Path
+* POST /dashboard/de/questions        (Save questions to DB)
 * GET /dashboard/de/questions/:id     (Get the list of questions and their respective IDs)
+* GET /question/:id                   (Get single question) 
+* POST /question/:id                  (Update single question)
