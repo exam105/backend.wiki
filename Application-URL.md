@@ -16,3 +16,4 @@
 * GET /dashboard/de/questions/:id     (Get the list of questions and their respective IDs)
 * GET /question/:id                   (Get single question) 
 * POST /question/:id                  (Update single question)
+* DEL question/:id/meta/:metaid       (Delete question document from Question collection and also entry in the Metadata collection)
