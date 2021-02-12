@@ -13,7 +13,7 @@
 
 ### Question Backend Path
 * POST /dashboard/de/questions        (Save questions to DB)
-* GET /dashboard/de/questions/:id     (Get the list of questions and their respective IDs)
+* GET /dashboard/de/questions/:id     (Get the list of questions based on Metadata IDs)
 * GET /question/:id                   (Get single question) 
 * POST /question/:id                  (Update single question)
-* DEL question/:id/meta/:metaid       (Delete question document from Question collection and also entry in the Metadata collection)
+* DEL question/:id(questionID)/meta/:metaid(metadata ID)       (Delete question document from Question collection and also entry in the Metadata collection)
