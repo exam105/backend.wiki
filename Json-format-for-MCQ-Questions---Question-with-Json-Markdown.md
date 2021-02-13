@@ -149,3 +149,37 @@
    },
 ]
 ```
+
+Single Question Json (To add question to existing paper)
+```Json
+  {
+    "questions": "first question",
+    "marks": "3",
+    "options": [
+      {
+        "option": "1",
+        "correct": false
+      },
+      {
+        "option": "2",
+        "correct": false
+      },
+      {
+        "option": "3",
+        "correct": true
+      },
+      {
+        "option": "4",
+        "correct": false
+      }
+    ],
+    "topic": [
+      {
+        "topic": "first topic"
+      },
+      {
+        "topic": "second topic"
+      }
+    ]
+  }
+```
