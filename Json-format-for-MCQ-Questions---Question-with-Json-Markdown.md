@@ -150,7 +150,7 @@
 ]
 ```
 
-Single Question Json (To add question to existing paper)
+Single Question Json (To Add question to existing paper and Update any question )
 ```Json
   {
     "questions": "first question",
