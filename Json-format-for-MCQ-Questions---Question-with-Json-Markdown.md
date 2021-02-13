@@ -30,7 +30,7 @@
         "correct": false
       }
     ],
-    "topic": [
+    "topics": [
       {
         "topic": "first topic"
       },
@@ -60,7 +60,7 @@
         "correct": false
       }
     ],
-    "topic": [
+    "topics": [
       {
         "topic": "third topic"
       },
@@ -105,7 +105,7 @@
         "correct": false
       }
     ],
-    "topic": [
+    "topics": [
       {
         "topic": "Economics first topic"
       },
@@ -173,7 +173,7 @@
         "correct": false
       }
     ],
-    "topic": [
+    "topics": [
       {
         "topic": "first topic"
       },
