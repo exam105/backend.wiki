@@ -150,7 +150,7 @@
 ]
 ```
 
-### Single Question Json (To Add question to existing paper and Update any question )
+### Single Question Json (To Update any question in existing paper )
 ```Json
   {
     "questions": "first question",
@@ -182,4 +182,39 @@
       }
     ]
   }
+```
+
+### Single Question Json (To Add question to existing paper)
+```Json
+{
+    "id": "60281e03e9f925702cb8e90c",
+    "questions": "This is 3rdupdated question to an existing paper",
+    "marks": "3",
+    "options": [
+        {
+            "option": "1111",
+            "correct": false
+        },
+        {
+            "option": "2222",
+            "correct": false
+        },
+        {
+            "option": "3333",
+            "correct": true
+        },
+        {
+            "option": "4444",
+            "correct": false
+        }
+    ],
+    "topics": [
+        {
+            "topic": "1. Tomorrow you will have to perform medical test"
+        },
+        {
+            "topic": "2. Get your test done from a reputable laboratory."
+        }
+    ]
+}
 ```
