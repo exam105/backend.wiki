@@ -17,3 +17,4 @@
 * GET /dashboard/de/question/:id                   (Get single question) 
 * POST /dashboard/de/question/:id                  (Update single question)
 * DEL /dashboard/de/question/:id (**questionID**)/meta/:metaid(**metadata ID**)       (Delete single question document from Question collection and also entry in the Metadata collection)
+* PUT /dashboard/de/question/meta/:metaid   (Add single question to the existing paper)
