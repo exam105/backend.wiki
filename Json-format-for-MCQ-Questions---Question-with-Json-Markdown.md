@@ -153,6 +153,7 @@
 ### Single Question Json (To Update any question in existing paper )
 ```Json
   {
+    "id": "60281e03e9f925702cb8e90c",
     "questions": "first question",
     "marks": "3",
     "options": [
@@ -187,7 +188,6 @@
 ### Single Question Json (To Add question to existing paper)
 ```Json
 {
-    "id": "60281e03e9f925702cb8e90c",
     "questions": "This is 3rdupdated question to an existing paper",
     "marks": "3",
     "options": [
