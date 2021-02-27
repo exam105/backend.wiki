@@ -197,7 +197,7 @@
   }
 ```
 
-### Single Question Json (To Add question to existing paper)
+### Single Question JSON (To Add question to existing paper)
 ```Json
 {
     "questions": "This is 3rdupdated question to an existing paper",
@@ -227,6 +227,17 @@
         {
             "topic": "2. Get your test done from a reputable laboratory."
         }
+    ],
+    "images": [
+      {
+        "imageurl": "https://exam105.s3-ap-southeast-1.amazonaws.com/2pG2jTSQCmnCwMNxmTXuHS.jpeg"
+      },
+      {
+        "imageurl": "https://exam105.s3-ap-southeast-1.amazonaws.com/2pG2jTSQCmnCwMNxmTXuHS.jpeg"
+      },
+      {
+        "imageurl": "https://exam105.s3-ap-southeast-1.amazonaws.com/2pG2jTSQCmnCwMNxmTXuHS.jpeg"
+      }      
     ]
 }
 ```
