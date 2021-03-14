@@ -14,5 +14,7 @@
 * https://tutorial.math.lamar.edu/mathjax.aspx (MathJax configuration and help)
 * https://www.tuhh.de/MathJax/test/examples.html
 
-# Markdown to Json Converter
+#### Markdown Cheat Sheet
+https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
+#### Markdown to Json Converter
 - https://hjson.github.io/try.html
