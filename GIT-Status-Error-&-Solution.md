@@ -22,8 +22,8 @@ Ref: [https://stackoverflow.com/questions/4254389/git-corrupt-loose-object](http
 
 
 ***
-```Shell
-muhammad@muhammad:~/go/src/github.com/exam105-UPD/backend$ git fsck
+```lang-bash
+muhammad@muhammad:~/$ git fsck
 Checking object directories: 100% (256/256), done.
 Checking objects: 100% (12/12), done.
 error: refs/heads/exam105-48: invalid sha1 pointer ab22d9d3d8148e2170702ef275eb975e5d6d276c
