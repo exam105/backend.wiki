@@ -1,13 +1,12 @@
 ### Issue 
 ```bash
-muhammad@muhammad:~/go/src/github.com/exam105-UPD/backend$ git status
+muhammad@muhammad:~/$ git status
 error: object file .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c is empty
 error: object file .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c is empty
 error: object file .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c is empty
 fatal: loose object ab22d9d3d8148e2170702ef275eb975e5d6d276c (stored in .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c) is corrupt
-muhammad@muhammad:~/go/src/github.com/exam105-UPD/backend$ 
-
 ```
+
 ### Cause of issue
 This issue can be caused by unexpected shutdown of OS or Machine. 
 
