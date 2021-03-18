@@ -21,7 +21,7 @@ This can be solved by the following commands
 - Create a new or temp branch standing at main
 - Apply stash to the new branch
 
-Ref: [https://stackoverflow.com/questions/4254389/git-corrupt-loose-object](https://stackoverflow.com/questions/4254389/git-corrupt-loose-object)
+Ref: [https://stackoverflow.com/questions/4254389/git-corrupt-loose-object](https://stackoverflow.com/questions/4254389/git-corrupt-loose-object) [Check _**Felipe Pereira**_ answer]
 
 
 ***
