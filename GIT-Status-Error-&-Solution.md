@@ -8,7 +8,7 @@ fatal: loose object ab22d9d3d8148e2170702ef275eb975e5d6d276c (stored in .git/obj
 ```
 
 ### Cause of issue
-This issue can be caused by unexpected shutdown of OS or Machine. 
+This issue can arise if files are damaged by an improper shutdown of a computer/VM for any reason.   
 If you have unstaged or staged files then those will be corrupted.
 
 ### Solution
