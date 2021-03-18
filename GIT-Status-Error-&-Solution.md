@@ -46,3 +46,5 @@ Remove the branch reference using following command
 ```
 rm .git/refs/heads/exam105-48 
 ```
+
+Ref: https://stackoverflow.com/questions/20694882/how-do-i-delete-a-local-git-branch-when-it-cant-look-up-commit-object-in-refs
