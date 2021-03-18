@@ -1,5 +1,5 @@
 ### Issue 
-``` shell
+```shell
 muhammad@muhammad:~/go/src/github.com/exam105-UPD/backend$ git status
 error: object file .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c is empty
 error: object file .git/objects/ab/22d9d3d8148e2170702ef275eb975e5d6d276c is empty
