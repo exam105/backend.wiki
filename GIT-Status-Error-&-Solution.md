@@ -22,6 +22,8 @@ Ref: [https://stackoverflow.com/questions/4254389/git-corrupt-loose-object](http
 
 
 ***
+
+The branch `exam105-48` is not valid anymore.
 ```lang-bash
 muhammad@muhammad:~/$ git fsck
 Checking object directories: 100% (256/256), done.
@@ -34,4 +36,9 @@ dangling commit 08e92559ddbe0b31bac079aa82766fc510b0935c
 dangling commit c1b10680b2cc7659a16c107f8cd5ca858f13b0fb
 dangling commit c097143dea36dcde71abb91da10437506d8d8616
 dangling blob d4078f68917c361fa0ad66aac0459e2fc716689a
+```
+
+Remove the branch reference using following command
+```
+rm .git/refs/heads/exam105-48 
 ```
