@@ -15,8 +15,11 @@ If you have unstaged or staged files then those will be corrupted.
 This can be solved by the following commands
 - find .git/objects/ -size 0 -exec rm -f {} \;
 - git fetch origin
-- git symbolic-ref HEAD refs/heads/<master or main>
+- git symbolic-ref HEAD refs/heads/master or main
 - git status 
+- Stash changes
+- Create a new or temp branch standing at main
+- Apply stash to the new branch
 
 Ref: [https://stackoverflow.com/questions/4254389/git-corrupt-loose-object](https://stackoverflow.com/questions/4254389/git-corrupt-loose-object)
 
@@ -37,6 +40,7 @@ dangling commit c1b10680b2cc7659a16c107f8cd5ca858f13b0fb
 dangling commit c097143dea36dcde71abb91da10437506d8d8616
 dangling blob d4078f68917c361fa0ad66aac0459e2fc716689a
 ```
+The line **error: refs/heads/exam105-48** is showing that the branch has been corrupted. To remove this branch's reference from git, use the following command
 
 Remove the branch reference using following command
 ```
