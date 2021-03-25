@@ -72,6 +72,46 @@
   }
 ]
 ```
+### Add Theory Question
+```
+[
+  {
+    "subject": "Mathematics",
+    "system": "IGCSE",
+    "board": "Edexcel",
+    "series": "2",
+    "paper": "Foundation",
+    "year": "2015",
+    "month": "May"
+  },
+  {
+    "questions": "1. Theory question",
+    "marks": "3",
+    "answer": "| Python Operator | Description  | \n | :---: | :---: | \n | `+` | addition | \n | `-` | subtraction | \n | `*` | multiplication | \n | `/` | division | \n | `**` | power |",
+    "topics": [
+      {
+        "topic": "first topic"
+      },
+      {
+        "topic": "second topic"
+      }
+    ]
+  },
+  {
+    "questions": "2. Theory question",
+    "marks": "4",
+    "answer": "| Python Operator | Description  | \n | :---: | :---: | \n | `+` | addition | \n | `-` | subtraction | \n | `*` | multiplication | \n | `/` | division | \n | `**` | power |",
+    "topics": [
+      {
+        "topic": "third topic"
+      },
+      {
+        "topic": "fourth topic"
+      }
+    ]
+  }
+]
+```
 ### Sample Markdown Json
 
 ``` json
