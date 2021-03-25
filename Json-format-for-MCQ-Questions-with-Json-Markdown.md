@@ -73,7 +73,7 @@
 ]
 ```
 ### Add Theory Question
-```
+``` Json
 [
   {
     "subject": "Mathematics",
