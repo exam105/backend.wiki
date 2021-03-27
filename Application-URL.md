@@ -18,3 +18,8 @@
 * POST /dashboard/de/question/:id                  (Update single question)
 * DEL /dashboard/de/question/:id (**questionID**)/meta/:metaid(**metadata ID**)       (Delete single question document from Question collection and also entry in the Metadata collection)
 * PUT /dashboard/de/question/meta/:metaid   (Add single question to the existing paper)
+
+### Theory Question Backend Path
+* POST /dashboard/de/questions/theory               (Save questions to DB)
+* GET  /dashboard/de/questions/theory/:id           (Get the list of questions based on Metadata IDs)
+* POST /dashboard/de/question/theory/:id                   (Update single theory question)
