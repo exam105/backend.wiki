@@ -21,6 +21,6 @@
 
 ### Theory Question Backend Path
 * POST /dashboard/de/questions/theory               (Save questions to DB)
-* GET  /dashboard/de/questions/theory/:id           (Get the list of questions based on Metadata IDs)
+* GET  /dashboard/de/question/theory/:id           (Get the list of questions based on Metadata IDs)
 * POST /dashboard/de/question/theory/:id            (Update single theory question)
 * PUT  /question/theory/meta/:metaid                (Add single question to the existing paper)
