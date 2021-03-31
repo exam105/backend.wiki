@@ -11,7 +11,7 @@
 * POST /dashboard/de/metadata/:id     (Update metadata by user)
 * DELETE /dashboard/de/metadata/:id   (Delete metadata by user - This function will only delete metadata but the question will remain in the DB)
 
-### Question Backend Path
+### MCQs Question Backend Path
 * POST /dashboard/de/questions                     (Save questions to DB)
 * GET /dashboard/de/questions/:id                  (Get the list of questions based on Metadata IDs)
 * GET /dashboard/de/question/:id                   (Get single question) 
