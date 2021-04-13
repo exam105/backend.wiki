@@ -12,7 +12,7 @@
     "is_theory": false
   },
   {
-    "questions": "first question",
+    "question": "first question",
     "marks": "3",
     "options": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "questions": "second Question",
+    "question": "second Question",
     "marks": "4",
     "options": [
       {
@@ -87,7 +87,7 @@
     "is_theory": true
   },
   {
-    "questions": "1. Theory question",
+    "question": "1. Theory question",
     "marks": "3",
     "answer": "| Python Operator | Description  | \n | :---: | :---: | \n | `+` | addition | \n | `-` | subtraction | \n | `*` | multiplication | \n | `/` | division | \n | `**` | power |",
     "topics": [
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "questions": "2. Theory question",
+    "question": "2. Theory question",
     "marks": "4",
     "answer": "| Python Operator | Description  | \n | :---: | :---: | \n | `+` | addition | \n | `-` | subtraction | \n | `*` | multiplication | \n | `/` | division | \n | `**` | power |",
     "topics": [
