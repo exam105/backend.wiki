@@ -7,8 +7,7 @@
     "board": "Edexcel",
     "series": "2",
     "paper": "Foundation",
-    "year": "2015",
-    "month": "May",
+    "date" : "2018-09-22T12:42:31Z",
     "is_theory": false
   },
   {
