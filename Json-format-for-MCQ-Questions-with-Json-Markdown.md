@@ -1,4 +1,4 @@
-### Add questions of a paper
+### Add MCQs questions of a paper
 ``` Json
 [
   {
@@ -72,7 +72,7 @@
   }
 ]
 ```
-### Add Theory Question
+### Add Theory Question Paper
 ``` Json
 [
   {
@@ -168,7 +168,7 @@
   }
 ]
 ```
-### Sample Select Json
+### Sample Select Json - Metadata
 
 ```json
 [
