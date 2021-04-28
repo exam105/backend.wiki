@@ -171,32 +171,14 @@
 ### Sample Select Json - Metadata
 
 ```json
-[
-    {
+{
     "subject": "Mathematics",
     "system": "IGCSE",
     "board": "Edexcel",
     "series": "2",
     "paper": "Foundation",
     "date" : "2018-09-22T12:42:31Z"
-    },
-   {
-     "subject": "English",
-     "system": "IGCSE",
-     "board": "Edexcel",
-     "series": "1",
-     "paper": "Foundation",
-     "date" : "2018-09-22T12:42:31Z"
-   },
-   {
-     "subject": "Urdu",
-     "system": "IGCSE",
-     "board": "Edexcel",
-     "series": "5",
-     "paper": "Foundation",
-     "date" : "2018-09-22T12:42:31Z"
-   },
-]
+}
 ```
 
 ### Single Question Json (To Update any question in existing paper )
