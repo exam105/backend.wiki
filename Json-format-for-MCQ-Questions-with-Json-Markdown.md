@@ -168,7 +168,7 @@
   }
 ]
 ```
-### Sample Select Json - Metadata
+### Sample Metadata Json - Update
 
 ```json
 {
