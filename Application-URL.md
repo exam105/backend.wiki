@@ -27,3 +27,5 @@
 * PUT  /dashboard/de/question/theory/meta/:metaid   (Add single question to the existing paper)
 * DEL /dashboard/de/question/theory/:id (**questionID**)/meta/:metaid(**metadata ID**)       (Delete single question document from Question collection and also entry in the Metadata collection)
 
+### Search Backend Path
+* POST  /dashboard/de/search/data             (Search based on Subject, Date, System, Board)
