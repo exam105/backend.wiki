@@ -271,3 +271,13 @@
     ]
 }
 ```
+
+### Search By date
+```json
+{
+    "subject": "Urdu",
+    "system" : "IGCSE",
+    "board" : "Edexcel",
+    "date" : "2015-09-22T00:00:00.0Z"
+}
+```
