@@ -11,4 +11,4 @@ The build failed because the process exited too early. This probably means the s
 
 - Clean Jenkins log     
   Remove the **durable** folder from Jenkins     
-  wrapper script does not seem to be touching the log file in /var/lib/jenkins/workspace/Exam105-FrontEnd@tmp/durable-05949b96
+  `wrapper script does not seem to be touching the log file in /var/lib/jenkins/workspace/Exam105-FrontEnd@tmp/durable-05949b96`
