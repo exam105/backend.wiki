@@ -12,3 +12,6 @@ The build failed because the process exited too early. This probably means the s
 - Clean Jenkins log     
   Remove the **durable** folder from Jenkins     
   `wrapper script does not seem to be touching the log file in /var/lib/jenkins/workspace/Exam105-FrontEnd@tmp/durable-05949b96`
+
+- `GENERATE_SOURCEMAP=false`
+   https://stackoverflow.com/questions/62663167/dockerizing-react-in-production-mode-fatal-error-ineffective-mark-compacts-nea
