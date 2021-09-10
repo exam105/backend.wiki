@@ -29,3 +29,20 @@
 
 ### Search Backend Path
 * POST  /dashboard/de/search/date             (Search based on Subject, Date, System, Board)
+
+#### Postman sample object for searching papers by daterange:
+{
+    "subject": "Math",
+    "system": "GCSE",
+    "board": "Edexcel",
+    "from_date": "2010-02-01T00:00:00.000Z",
+    "to_date": "2022-02-01T00:00:00.000Z"
+}
+
+#### Postman sample object for searching papers by date:
+{
+    "subject": "Math",
+    "system": "GCSE",
+    "board": "Edexcel",
+    "date": "2010-02-01T00:00:00.000Z"
+}
