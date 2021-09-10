@@ -41,9 +41,11 @@
 }
 ```
 #### Postman sample object for searching papers by date:
+```json
 {
     "subject": "Math",
     "system": "GCSE",
     "board": "Edexcel",
     "date": "2010-02-01T00:00:00.000Z"
 }
+```
