@@ -27,9 +27,9 @@
 * PUT  /dashboard/de/question/theory/meta/:metaid   (Add single question to the existing paper)
 * DEL /dashboard/de/question/theory/:id (**questionID**)/meta/:metaid(**metadata ID**)       (Delete single question document from Question collection and also entry in the Metadata collection)
 
-### Search Backend Path
+### Search Backend Path (JWT-free)
 * POST  /dashboard/de/search/date             (Search based on Subject, Date, System, Board)
-
+* GET /exam/question/:id  (Get single question by questionID (regardless of theory or mcq))
 #### Postman sample object for searching papers by daterange:
 ```json
 {
