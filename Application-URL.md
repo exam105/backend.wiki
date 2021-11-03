@@ -29,7 +29,10 @@
 
 ### Search Backend Path (JWT-free)
 * POST  /dashboard/de/search/date             (Search based on Subject, Date, System, Board)
-* GET /exam/question/:id  (Get single question by questionID (regardless of theory or mcq))
+* GET /exam/question/:id  (Get single mcq question by questionID)
+* GET /exam/question/theory/:id  (Get single theory question by questionID)   ---> This url is not deployed to the production yet
+* GET /exam/questions/:id  (Get the list of mcq questions based on Metadata ID)
+* GET /exam/questions/theory:id  (Get the list of theory questions based on Metadata ID)
 #### Postman sample object for searching papers by daterange:
 ```json
 {
