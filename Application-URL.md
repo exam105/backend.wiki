@@ -9,7 +9,7 @@
 * GET  /dashboard/de/test
 * GET  /dashboard/de/metadata         (Get metadata by user)
 * POST /dashboard/de/metadata/:id     (Update metadata by user)
-* DELETE /dashboard/de/metadata/:id   (Delete metadata by user - This function will only delete metadata but the question and relevant images will remain in the DB)
+* DELETE /dashboard/de/metadata/:id   (Delete metadata by user - This function will only delete metadata but the questions and relevant images will remain in the DB)
 
 ### MCQs Question Backend Path
 * POST /dashboard/de/questions                     (Save questions to DB)
