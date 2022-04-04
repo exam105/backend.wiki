@@ -54,3 +54,6 @@
 ### Images Backend Path
 * PUT 	/exam/question/uploadimage   [body: file{file type}, subject{string type}] (this query adds an image to S3)
 * DELETE  /exam/question/deleteimage/:subject/:imagename     (this query deletes an image from S3)
+
+### Homepage JSON Path
+* GET /exam/homepage/links   (gets the json data to populate cards on the Home page of public app)
