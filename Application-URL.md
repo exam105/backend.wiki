@@ -52,5 +52,5 @@
 }
 ```
 ### Images Backend Path
-* POST 	/exam/question/uploadimage   [body: file{file type}, subject{string type}] (this query adds an image to S3)
+* PUT 	/exam/question/uploadimage   [body: file{file type}, subject{string type}] (this query adds an image to S3)
 * DELETE  /exam/question/deleteimage/:subject/:imagename     (this query deletes an image from S3)
