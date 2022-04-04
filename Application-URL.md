@@ -51,3 +51,6 @@
     "date": "2010-02-01T00:00:00.000Z"
 }
 ```
+### Images Backend Path
+* POST 	/exam/question/uploadimage   [body: file{file type}, subject{string type}] (this query adds an image to S3)
+* DELETE  /exam/question/deleteimage/:subject/:imagename     (this query deletes an image from S3)
