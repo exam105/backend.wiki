@@ -14,3 +14,10 @@ Looking at the above method, you just have to edit the _**light red**_ values ac
 * Edit light red coloured values only i.e., no. of requests per second & data size exchanged per request. Once you enter these values, you will get the results automatically.
 
 * Purple coloured values are Singapore Region Standard Rates taken from AWS Official Website, update on July 2022. (Only edit/update these according to yourself if you found these outdated)
+
+***
+
+## **Download Calculator**
+
+Download the AWS S3 Calculator from our Documentation-support Repository.
+https://github.com/exam105/documentation-support/blob/main/AWS%20S3%20Calculator/AWS%20S3%20Calculator.xlsx
