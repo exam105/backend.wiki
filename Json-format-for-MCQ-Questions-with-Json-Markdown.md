@@ -8,7 +8,9 @@
     "series": "2",
     "paper": "Foundation",
     "date" : "2018-09-22T12:42:31Z",
-    "is_theory": false
+    "is_theory": false,
+    "reference": "4MA0/4H KMA0/4H",
+    "notes": "Core"
   },
   {
     "question": "first question",
